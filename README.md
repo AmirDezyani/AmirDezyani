@@ -57,11 +57,8 @@ I work primarily on **Python / Django / PostgreSQL** backends where correctness,
 
 <div align="center">
   <br />
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,django,postgres,redis,go,ts,react,flutter,dart,sqlite,docker,nginx,linux,githubactions,git&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,django,postgres,redis,go,ts,react,flutter,dart,sqlite,docker,nginx,linux,githubactions,git&theme=light" />
-    <img src="https://skillicons.dev/icons?i=py,django,postgres,redis,go,ts,react,flutter,dart,sqlite,docker,nginx,linux,githubactions,git&theme=dark" alt="Tech Stack Icons" />
-  </picture>
+  <img src="https://skillicons.dev/icons?i=py,django,postgres,redis,go,ts,react,flutter,dart,sqlite,docker,nginx,linux,githubactions,git&perline=8&theme=dark#gh-dark-mode-only" alt="Tech Stack Icons" />
+  <img src="https://skillicons.dev/icons?i=py,django,postgres,redis,go,ts,react,flutter,dart,sqlite,docker,nginx,linux,githubactions,git&perline=8&theme=light#gh-light-mode-only" alt="Tech Stack Icons" />
 </div>
 
 ---
