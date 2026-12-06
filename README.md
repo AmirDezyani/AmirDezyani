@@ -57,8 +57,11 @@ I work primarily on **Python / Django / PostgreSQL** backends where correctness,
 
 <div align="center">
   <br />
-  <img src="https://skillicons.dev/icons?i=py,django,postgres,redis,go,ts,react,flutter,dart,sqlite,docker,nginx,linux,githubactions,git&perline=8&theme=dark#gh-dark-mode-only" alt="Tech Stack Icons" />
-  <img src="https://skillicons.dev/icons?i=py,django,postgres,redis,go,ts,react,flutter,dart,sqlite,docker,nginx,linux,githubactions,git&perline=8&theme=light#gh-light-mode-only" alt="Tech Stack Icons" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Cdjango%2Cpostgres%2Credis%2Cgo%2Cts%2Creact%2Cflutter%2Cdart%2Csqlite%2Cdocker%2Cnginx%2Clinux%2Cgithubactions%2Cgit&perline=8&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py%2Cdjango%2Cpostgres%2Credis%2Cgo%2Cts%2Creact%2Cflutter%2Cdart%2Csqlite%2Cdocker%2Cnginx%2Clinux%2Cgithubactions%2Cgit&perline=8&theme=light" />
+    <img src="https://skillicons.dev/icons?i=py,django,postgres,redis,go,ts,react,flutter,dart,sqlite,docker,nginx,linux,githubactions,git&perline=8&theme=dark" alt="Tech Stack Icons" />
+  </picture>
 </div>
 
 ---
