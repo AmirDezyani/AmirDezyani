@@ -35,43 +35,106 @@ I work primarily on **Python / Django / FastAPI / PostgreSQL** backends where co
 
 ### Projects
 
-<details>
-  <summary><strong>Hamlaneh</strong> · <code>go · react · websockets · livekit · mls e2ee</code></summary>
+<details open>
+  <summary>
+    <strong>hamlaneh · self-hosted team communication</strong> &nbsp;
+    <img src="https://img.shields.io/badge/GO-00ADD8?style=flat-square" alt="Go" />
+    <img src="https://img.shields.io/badge/REACT-0E7490?style=flat-square" alt="React" />
+    <img src="https://img.shields.io/badge/LIVEKIT-6D28D9?style=flat-square" alt="LiveKit" />
+    <img src="https://img.shields.io/badge/MLS_E2EE-B45309?style=flat-square" alt="MLS E2EE" />
+    <img src="https://img.shields.io/badge/OPEN_SOURCE-059669?style=flat-square" alt="Open Source" />
+  </summary>
 
-  Open-source (`AGPL-3.0`), self-hosted team communication platform built for lightweight deployment and full organizational data ownership, supporting channels, DMs, file sharing, `LiveKit` + `TURN` audio/video calls, `MLS` (`OpenMLS`) E2EE, and bilingual EN/FA RTL support *(developed & tested)*.
-
-  **Stack:** Go, React, TypeScript, Tauri v2, PostgreSQL, SQLite, WebSockets, LiveKit, TURN, OpenMLS (WASM)<br />
-  **Repo:** [hamlaneh/hamlaneh](https://github.com/hamlaneh/hamlaneh)
+  <table>
+    <tr>
+      <td width="60%" valign="top">
+        <p><strong>Open-source team communication platform built for full organizational data ownership and simple self-hosting.</strong></p>
+        <p><code>WebSockets (Resync)</code> · <code>LiveKit + TURN</code> · <code>OpenMLS (WASM)</code> · <code>Tauri v2</code></p>
+        <p>Channels, DMs, file sharing, audio/video conferencing, bilingual EN/FA RTL UI, Docker Compose &amp; SQLite home mode.</p>
+        <p><strong>Repo:</strong> <a href="https://github.com/hamlaneh/hamlaneh">hamlaneh/hamlaneh</a></p>
+      </td>
+      <td width="40%" valign="top">
+        <table>
+          <tr><td><code>ROLE</code></td><td><strong>Founder &amp; Solo Builder</strong></td></tr>
+          <tr><td><code>STATUS</code></td><td>Developed &amp; Tested</td></tr>
+          <tr><td><code>LICENSE</code></td><td>AGPL-3.0</td></tr>
+          <tr><td><code>CORE</code></td><td>Go · React · PostgreSQL</td></tr>
+        </table>
+      </td>
+    </tr>
+  </table>
 
 </details>
 
 <details>
-  <summary><strong>HamBashgah (Private SaaS)</strong> · <code>python · django 5.2 · postgresql · multi-tenant</code></summary>
+  <summary>
+    <strong>HamBashgah · multi-tenant club SaaS</strong> &nbsp;
+    <img src="https://img.shields.io/badge/PYTHON-1D4ED8?style=flat-square" alt="Python" />
+    <img src="https://img.shields.io/badge/DJANGO_5.2-065F46?style=flat-square" alt="Django 5.2" />
+    <img src="https://img.shields.io/badge/POSTGRESQL-334155?style=flat-square" alt="PostgreSQL" />
+    <img src="https://img.shields.io/badge/PRIVATE_SAAS-7C3AED?style=flat-square" alt="Private SaaS" />
+  </summary>
 
-  Multi-tenant sports club management SaaS (`Owner`, `Manager`, `Member`, `Platform` panels) with strict `Club` tenant isolation, concurrency-safe court scheduling via PostgreSQL row locks & exclusion constraints, an append-only double-entry financial ledger, and 18 ADRs.
-
-  **Stack:** Python 3.13, Django 5.2 LTS, DRF, PostgreSQL 16, Redis, Celery, Docker, OpenAPI<br />
-  **Status:** Private SaaS product
+  <table>
+    <tr>
+      <td width="60%" valign="top">
+        <p><strong>Multi-tenant sports club management SaaS with Owner, Manager, Member, and Platform panels.</strong></p>
+        <p><code>Club Tenant Isolation</code> · <code>Exclusion Constraints</code> · <code>Append-Only Ledger</code></p>
+        <p>Concurrency-safe court scheduling via PostgreSQL row locks, capability-based RBAC, double-entry accounting, and Jalali calendar rules.</p>
+      </td>
+      <td width="40%" valign="top">
+        <table>
+          <tr><td><code>ROLE</code></td><td><strong>Product Owner &amp; Builder</strong></td></tr>
+          <tr><td><code>DOCS</code></td><td>18 Architecture ADRs</td></tr>
+          <tr><td><code>STATUS</code></td><td>Private SaaS</td></tr>
+          <tr><td><code>STACK</code></td><td>DRF · Redis · Celery</td></tr>
+        </table>
+      </td>
+    </tr>
+  </table>
 
 </details>
 
 <details>
-  <summary><strong>xui-shop</strong> · <code>go · react · sqlite · telegram bot · usdt</code></summary>
+  <summary>
+    <strong>xui-shop · 3x-ui sales automation</strong> &nbsp;
+    <img src="https://img.shields.io/badge/GO-00ADD8?style=flat-square" alt="Go" />
+    <img src="https://img.shields.io/badge/REACT-0E7490?style=flat-square" alt="React" />
+    <img src="https://img.shields.io/badge/SQLITE-334155?style=flat-square" alt="SQLite" />
+    <img src="https://img.shields.io/badge/USDT_PAY-B45309?style=flat-square" alt="USDT" />
+    <img src="https://img.shields.io/badge/PINNED-059669?style=flat-square" alt="Pinned" />
+  </summary>
 
-  Single-binary `3x-ui` VPN sales automation featuring a Telegram storefront bot, automated on-chain USDT payment verification (`TRC-20` / `BEP-20`), instant link/QR provisioning, and a bilingual RTL/EN operator dashboard.
-
-  **Stack:** Go, React, TypeScript, Vite, SQLite, Docker<br />
-  **Repo:** [AmirDezyani/xui-shop](https://github.com/AmirDezyani/xui-shop)
+  <table>
+    <tr>
+      <td width="60%" valign="top">
+        <p><strong>Single-binary 3x-ui automation combining a Telegram storefront bot with a bilingual operator dashboard.</strong></p>
+        <p><code>On-Chain USDT (TRC-20 / BEP-20)</code> · <code>Auto Provisioning</code> · <code>Docker</code></p>
+        <p><strong>Repo:</strong> <a href="https://github.com/AmirDezyani/xui-shop">AmirDezyani/xui-shop</a></p>
+      </td>
+      <td width="40%" valign="top">
+        <table>
+          <tr><td><code>ROLE</code></td><td><strong>Creator</strong></td></tr>
+          <tr><td><code>DEPLOY</code></td><td>Single Binary / Docker</td></tr>
+          <tr><td><code>UI</code></td><td>EN &amp; Persian RTL</td></tr>
+          <tr><td><code>STACK</code></td><td>Go · React · TS · SQLite</td></tr>
+        </table>
+      </td>
+    </tr>
+  </table>
 
 </details>
 
 <details>
-  <summary><strong>More Open Source &amp; Personal Builds</strong> · <em>wp-custom-admin · UnicTunnel · Hamyaad · Bots</em></summary>
+  <summary>
+    <strong>more builds · wp-custom-admin · UnicTunnel · Hamyaad · bots</strong> &nbsp;
+    <img src="https://img.shields.io/badge/ARCHIVE_%26_MORE-475569?style=flat-square" alt="More Builds" />
+  </summary>
 
-  - **[wp-custom-admin](https://github.com/AmirDezyani/wp-custom-admin)** — Zero-build white-label WordPress admin & login plugin (`PHP 7.4+`, CSS custom properties, role-based menus, EN/`fa_IR` RTL, `PHPUnit`).
-  - **[UnicTunnel](https://github.com/UnicTunnel)** — Lightweight `Go` VPS SSH-tunnel panel (`Unic-Tunnel-Panel`, pure-Go `SQLite`) paired with a `Flutter` desktop client (`Unic-Tunnel-App`, `sing-box` TUN sidecar).
-  - **Hamyaad** *(Private EdTech · In Progress)* — Offline-first postgraduate computer engineering exam-prep and adaptive study planning app (`Flutter`, `Dart`, `Riverpod`, `SQLite / Drift`, planned `Go` backend).
-  - **Social Bots & Mini Apps** *(Private)* — Containerized geospatial discovery bots, Telegram/Bale Mini Apps & admin dashboards (`FastAPI`, `SQLAlchemy 2.0`, `AsyncPG`, `GeoAlchemy2`, `MinIO`, `aiogram 3`, `grammY`, `Prisma`, `React/TS`).
+  - **[wp-custom-admin](https://github.com/AmirDezyani/wp-custom-admin)** *(Open Source · PHP)* — Zero-build white-label WordPress admin &amp; login plugin with CSS variables, role-based menus, EN/`fa_IR` RTL, and `PHPUnit` tests.
+  - **[UnicTunnel](https://github.com/UnicTunnel)** *(Open Source · Go &amp; Flutter)* — Lightweight `Go` VPS SSH-tunnel panel (`Unic-Tunnel-Panel`) paired with a `Flutter` desktop client (`Unic-Tunnel-App`, `sing-box` TUN sidecar).
+  - **Hamyaad** *(Private EdTech · In Progress)* — Offline-first postgraduate computer engineering exam-prep &amp; adaptive study planner (`Flutter`, `Dart`, `Riverpod`, `SQLite / Drift`, planned `Go` backend).
+  - **Social Bots &amp; Mini Apps** *(Private)* — Geospatial discovery bots, Telegram/Bale Mini Apps &amp; admin panels (`FastAPI`, `SQLAlchemy 2.0`, `AsyncPG`, `GeoAlchemy2`, `MinIO`, `aiogram 3`, `grammY`, `Prisma`, `React/TS`).
 
 </details>
 
@@ -79,39 +142,115 @@ I work primarily on **Python / Django / FastAPI / PostgreSQL** backends where co
 
 ### Company & Production Projects
 
-<details>
-  <summary><strong>Social &amp; Matchmaking Platform Rewrite</strong> · <code>company project · django · postgresql · ~500k users</code></summary>
+<details open>
+  <summary>
+    <strong>Social &amp; Matchmaking Platform Rewrite</strong> &nbsp;
+    <img src="https://img.shields.io/badge/DJANGO_DRF-065F46?style=flat-square" alt="Django DRF" />
+    <img src="https://img.shields.io/badge/POSTGRESQL-334155?style=flat-square" alt="PostgreSQL" />
+    <img src="https://img.shields.io/badge/REDIS_%2B_CELERY-991B1B?style=flat-square" alt="Redis and Celery" />
+    <img src="https://img.shields.io/badge/COMPANY_PROJECT-0E7490?style=flat-square" alt="Company Project" />
+  </summary>
 
-  Full backend rewrite from legacy JavaScript to Django REST Framework and PostgreSQL for an active platform with ~500K users. Migrated accounts, chat histories, and object-storage media links; eliminated N+1 bottlenecks, built lightweight pagination, and scaled with Redis, Celery, and PgBouncer.
-
-  **Stack:** Python, Django REST Framework, PostgreSQL, Redis, Celery, PgBouncer, Object Storage, Docker
+  <table>
+    <tr>
+      <td width="60%" valign="top">
+        <p><strong>Full backend rewrite from legacy JavaScript to Django REST Framework &amp; PostgreSQL for an active platform.</strong></p>
+        <p><code>~500K Users Migrated</code> · <code>N+1 Elimination</code> · <code>Object Storage</code> · <code>PgBouncer</code></p>
+        <p>Migrated user accounts, chat history, and media links without data loss; optimized heavy feeds with indexing, <code>select_related</code> / <code>prefetch_related</code>, and lightweight pagination.</p>
+      </td>
+      <td width="40%" valign="top">
+        <table>
+          <tr><td><code>TYPE</code></td><td><strong>Company Project · Prod</strong></td></tr>
+          <tr><td><code>OWNERSHIP</code></td><td>Full Backend</td></tr>
+          <tr><td><code>MIGRATION</code></td><td>~500K Users + Media</td></tr>
+          <tr><td><code>STACK</code></td><td>DRF · Postgres · Redis</td></tr>
+        </table>
+      </td>
+    </tr>
+  </table>
 
 </details>
 
 <details>
-  <summary><strong>Vehicle Transactions &amp; Online Contracts</strong> · <code>company project · apis · wallets · integrations</code></summary>
+  <summary>
+    <strong>Vehicle Transactions &amp; Online Contracts</strong> &nbsp;
+    <img src="https://img.shields.io/badge/API_V3-1D4ED8?style=flat-square" alt="API v3" />
+    <img src="https://img.shields.io/badge/3_PROVIDERS-6D28D9?style=flat-square" alt="3 Providers" />
+    <img src="https://img.shields.io/badge/WALLET_%26_REFUND-B45309?style=flat-square" alt="Wallet and Refund" />
+    <img src="https://img.shields.io/badge/COMPANY_PROJECT-0E7490?style=flat-square" alt="Company Project" />
+  </summary>
 
-  Main backend and infrastructure ownership for an online vehicle transaction and digital contract platform. Redesigned `v3` APIs, unified 3 external inquiry providers behind an abstraction layer (error mapping, health checks, timeout/retry), built multi-gateway payments, traceable Wallet/Refund flows, Redis OTP, GlitchTip monitoring, and frontend CI/CD.
-
-  **Stack:** Python, Django, DRF, PostgreSQL, Redis, External Inquiry & Payment APIs, GlitchTip, CI/CD
+  <table>
+    <tr>
+      <td width="60%" valign="top">
+        <p><strong>Main backend &amp; core infrastructure ownership for an online vehicle transaction and contract platform.</strong></p>
+        <p><code>Provider Abstraction</code> · <code>Health Monitoring</code> · <code>Redis OTP</code> · <code>GlitchTip &amp; CI/CD</code></p>
+        <p>Unified 3 external inquiry providers (error mapping, timeouts, retries), built multi-gateway payments and traceable Wallet/Refund workflows.</p>
+      </td>
+      <td width="40%" valign="top">
+        <table>
+          <tr><td><code>TYPE</code></td><td><strong>Company Project · Prod</strong></td></tr>
+          <tr><td><code>OWNERSHIP</code></td><td>Main Backend &amp; Infra</td></tr>
+          <tr><td><code>INTEGRATIONS</code></td><td>3 Providers + Gateways</td></tr>
+          <tr><td><code>STACK</code></td><td>Django · DRF · Redis</td></tr>
+        </table>
+      </td>
+    </tr>
+  </table>
 
 </details>
 
 <details>
-  <summary><strong>Mining &amp; Heavy-Freight Logistics Marketplace</strong> · <code>company project · multi-role · loyalty &amp; referrals</code></summary>
+  <summary>
+    <strong>Mining &amp; Heavy-Freight Logistics Marketplace</strong> &nbsp;
+    <img src="https://img.shields.io/badge/MULTI--ROLE-1D4ED8?style=flat-square" alt="Multi-Role" />
+    <img src="https://img.shields.io/badge/LOYALTY_%26_REFERRAL-B45309?style=flat-square" alt="Loyalty and Referral" />
+    <img src="https://img.shields.io/badge/COMPANY_PROJECT-0E7490?style=flat-square" alt="Company Project" />
+  </summary>
 
-  Sole backend implementation from business specifications to server deployment for a multi-role marketplace connecting heavy-truck drivers, fleet owners, mine owners, and brokers—featuring trip/tonnage-based driver loyalty rewards and multi-tier referral logic.
-
-  **Stack:** Relational Data Modeling, Multi-Role Access & Workflow Engine, Loyalty & Referral Systems
+  <table>
+    <tr>
+      <td width="60%" valign="top">
+        <p><strong>Sole backend implementation connecting heavy-truck drivers, fleet owners, mines, and brokers.</strong></p>
+        <p><code>Trip &amp; Tonnage Rules</code> · <code>Multi-Tier Referrals</code> · <code>Role Permissions</code></p>
+        <p>Translated domain specifications into relational models, workflow state transitions, and rule-based driver reward calculations.</p>
+      </td>
+      <td width="40%" valign="top">
+        <table>
+          <tr><td><code>TYPE</code></td><td><strong>Company Project</strong></td></tr>
+          <tr><td><code>OWNERSHIP</code></td><td>Solo Backend</td></tr>
+          <tr><td><code>DOMAIN</code></td><td>Logistics &amp; Mining</td></tr>
+          <tr><td><code>FEATURES</code></td><td>Loyalty + Referral Engine</td></tr>
+        </table>
+      </td>
+    </tr>
+  </table>
 
 </details>
 
 <details>
-  <summary><strong>Real-Time Matching &amp; Vertical Platforms</strong> · <code>company project · greenfield · cross-domain</code></summary>
+  <summary>
+    <strong>Real-Time Matching &amp; Vertical Platforms</strong> &nbsp;
+    <img src="https://img.shields.io/badge/GREENFIELD-059669?style=flat-square" alt="Greenfield" />
+    <img src="https://img.shields.io/badge/CROSS--DOMAIN-475569?style=flat-square" alt="Cross-Domain" />
+    <img src="https://img.shields.io/badge/COMPANY_PROJECT-0E7490?style=flat-square" alt="Company Project" />
+  </summary>
 
-  Built a greenfield backend from scratch for user discovery, matching, and voice/video communication; also contributed backend features to online course e-learning, medical appointment booking, AI chatbot fine-tuning, and lottery/reward platforms.
-
-  **Stack:** Python, Django, REST APIs, Matchmaking & Media Communication Workflows
+  <table>
+    <tr>
+      <td width="60%" valign="top">
+        <p><strong>Greenfield backend for discovery, matching, and voice/video calling, plus cross-product contributions.</strong></p>
+        <p><code>E-Learning Courses</code> · <code>Medical Booking</code> · <code>AI Chatbot</code> · <code>Lottery &amp; Rewards</code></p>
+      </td>
+      <td width="40%" valign="top">
+        <table>
+          <tr><td><code>TYPE</code></td><td><strong>Company Project</strong></td></tr>
+          <tr><td><code>OWNERSHIP</code></td><td>Full Backend (Match App)</td></tr>
+          <tr><td><code>SCOPE</code></td><td>Greenfield + Feature Work</td></tr>
+        </table>
+      </td>
+    </tr>
+  </table>
 
 </details>
 
