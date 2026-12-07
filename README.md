@@ -1,12 +1,14 @@
 <div align="center">
 
+# Amir .h Dezyani
+
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
-  <img src="./assets/hero-dark.svg" alt="Amir .h Dezyani — Backend-focused Software Engineer & Product Builder" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=620&lines=Software+Engineer+%26+Product+Builder;Python+%2F+Django+%2F+FastAPI+%2F+PostgreSQL;Data+Migrations+%26+Financial+Workflows;Building+Reliable+End-to-End+Products" />
+  <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=0284C7&center=true&vCenter=true&width=620&lines=Software+Engineer+%26+Product+Builder;Python+%2F+Django+%2F+FastAPI+%2F+PostgreSQL;Data+Migrations+%26+Financial+Workflows;Building+Reliable+End-to-End+Products" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=620&lines=Software+Engineer+%26+Product+Builder;Python+%2F+Django+%2F+FastAPI+%2F+PostgreSQL;Data+Migrations+%26+Financial+Workflows;Building+Reliable+End-to-End+Products" alt="Typing SVG" />
 </picture>
 
-<br /><br />
+<br />
 
 <p>
   <a href="mailto:amirhdezyani@gmail.com">
@@ -22,13 +24,12 @@
 
 ### Engineering Focus
 
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/pillars-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/pillars-light.svg" />
-    <img src="./assets/pillars-dark.svg" alt="Core Engineering Pillars" width="100%" />
-  </picture>
-</div>
+I work primarily on **Python / Django / FastAPI / PostgreSQL** backends where correctness, data integrity, and maintainability matter — and build complementary **Go**, **TypeScript / React**, and **Flutter** layers when taking products end-to-end.
+
+- **Backend Rewrites & Data Migrations:** Led full backend rewrites from legacy codebases to `Django REST Framework` + `PostgreSQL`, including migrating **~500K users** while preserving chat histories and object-storage media links.
+- **Database & Query Engineering:** Tackled N+1 bottlenecks, schema design, indexing, `select_related` / `prefetch_related`, lightweight pagination, `Redis` caching, `Celery` background jobs, and `PgBouncer` connection pooling.
+- **External Integrations & Financial Workflows:** Built unified abstraction layers over inconsistent third-party inquiry/payment APIs (error mapping, health checks, timeouts, retries), wallet & refund flows, and append-only double-entry ledgers (`idempotency`, `reversals`, row locking).
+- **Multi-Role & Product Systems:** Modeled rule-heavy domains including multi-tenant SaaS isolation, loyalty & referral engines, real-time `WebSocket` + `LiveKit` communication, and offline-first mobile architectures.
 
 ---
 
