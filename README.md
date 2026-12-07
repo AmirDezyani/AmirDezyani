@@ -22,6 +22,14 @@
 
 ---
 
+### Career & Engineering Map
+
+<p align="center">
+  <img src="./assets/transit-map.svg" alt="Amir .h Dezyani — career network map" width="100%" />
+</p>
+
+---
+
 ### Engineering Focus
 
 I work primarily on **Python / Django / FastAPI / PostgreSQL** backends where correctness, data integrity, and maintainability matter — and build complementary **Go**, **TypeScript / React**, and **Flutter** layers when taking products end-to-end.
